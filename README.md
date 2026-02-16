@@ -117,11 +117,3 @@ Comandos para manter o sistema limpo.
 * **Atualizar Flatpaks:** `flatpak update`
 
 ```
-
----
-
-### Próximos passos sugeridos:
-1. **GitHub:** Se você quiser que eu te ajude com os comandos específicos para criar o repositório e subir esse arquivo agora mesmo, é só avisar.
-2. **Bash/Zsh:** Gostaria de personalizar o seu terminal (o prompt) para que ele mostre a branch do Git e o ambiente Python ativo de forma visual?
-
-```
